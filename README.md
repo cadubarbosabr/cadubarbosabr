@@ -39,6 +39,7 @@ Over 15 years of experience in Information Technology building, securing, and ar
 *   **[Calcula Porcentagem](https://calcula-porcentagem.vercel.app/)**
 *   **[Imperium Romanum](https://imperium-romanum.vercel.app/)**
 *   **[Dota 2 Pick List](https://dota2-pick-list.vercel.app/)**
+*   **[Tabela Copa do Mundo 2026](https://tabela-jogos-copa-do-mundo-2026.vercel.app/)**
 
 ---
 
