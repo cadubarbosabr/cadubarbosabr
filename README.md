@@ -60,6 +60,8 @@ I operate at the intersection of **AI Security Engineering**, **Zero Trust IAM**
 
 ### 🚀 Latest Public Projects *(Auto-Updated)*
 
+> **Note:** This GitHub profile is primarily a personal lab for **vibe-coded ideas, prototypes, and independent experiments**. It does **not** necessarily reflect real-world enterprise engineering, architecture, or security work (which remains private/confidential). For my professional background, credentials, and essays, visit [cadubarbosa.com.br](https://www.cadubarbosa.com.br/en/).
+
 <!-- LATEST-REPOS:START -->
 | Project | What it does | Stack | Live | Updated |
 | :--- | :--- | :--- | :---: | :---: |
