@@ -62,8 +62,8 @@ def build_table(repos: list[dict]) -> str:
         name = r["name"]
         url = r["html_url"]
         desc = escape_cell(r.get("description") or "—")
-        if len(desc) > 120:
-            desc = desc[:117].rstrip() + "..."
+        if len(desc) > 160:
+            desc = desc[:157].rsplit(" ", 1)[0].rstrip(",;:") + "..."
         lang = r.get("language") or "Docs"
         homepage = (r.get("homepage") or "").strip()
         live = f"[Demo]({homepage})" if homepage else "—"
