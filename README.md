@@ -1,54 +1,88 @@
 <h1 align="center">Hi 👋, I'm Cadu Barbosa</h1>
-<h3 align="center">Technology Manager | Cloud Engineer & Cybersecurity Architect | ISO27001 Auditor </h3>
+<h3 align="center">Head of Technology &amp; AI Security Engineering | Cloud &amp; IAM Architect | ISO/IEC 27001 Lead Auditor</h3>
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=cadubarbosabr&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" /> 
+<p align="center">
+  <a href="https://www.cadubarbosa.com.br/en/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Website-cadubarbosa.com.br-0e75b6?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://www.cadubarbosa.com.br/blog/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Essays-43%20Field%20Notes-1e293b?style=flat-square" alt="Blog" />
+  </a>
+  <a href="https://www.cadubarbosa.com.br/en/tools/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Tools-Architecture%20%26%20Security-0f766e?style=flat-square" alt="Engineering Tools" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=cadubarbosabr&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-Over 15 years of experience in Information Technology building, securing, and architecting high-performance environments. From structuring support playbooks to deploying zero-trust architectures, I bridge the gap between technical execution and strategic business goals.
+**15+ years** building, securing, and scaling mission-critical systems across banking, energy, oil &amp; gas, consulting, and hospitality — including **Itaú Unibanco**, **Avanade (Microsoft)**, **TAESA**, **PRIO**, and **Marriott International**.
 
-- 🔭 **Currently working on:** Advanced Identity and Access Management (IAM/PAM) environments, Multi-Cloud integrations, and integrating Generative AI (LLMs/RAGs) into corporate ecosystems.
-- 🌱 **Currently learning:** Continuous improvement, Cyberdefense, optimizing modern IAM architectures (like NHI Ephemeral Access and JIT), and being better every day.
-- 💡 **Expertise:** Technical leadership, enterprise architecture frameworks (TOGAF, DDD, EDD, BPMN), and aligning infrastructure with rigorous security and regulatory standards (NIST, OWASP, MITRE, ANP, ANEEL).
-- 🎓 **Background:** MBA in IT Management from FIAP. Fluent in English and Spanish for international strategic communication.
-- 📝 **Writing:** I regularly publish articles on my [Blog](http://cadubarbosa.com.br/blog/).
-- 📫 **More about me:** Check out my [Portfolio](https://cadubarbosa.com.br/sobre-mim/).
-- 📗 **Certifications:** [Credly](https://www.credly.com/users/carlos-eduardo-barbosa-da-silva/badges#credly)
-- 💬 **Ask me about:** *Microsoft Azure Architecture, Cloud Security, IAM governance, or scaling operations from zero.*
-- ⚡ **Fun fact:** I'm *Carioca da Gema* 🏖️
+I operate at the intersection of **AI Security Engineering**, **Zero Trust IAM**, **multi-cloud resilience**, and **executive technical leadership** — bridging architecture depth with measurable business impact.
+
+- 🤖 **Scale &amp; AI Governance:** Governing and operationalizing **2,000+ autonomous AI agents** with **Okta, MCP (Model Context Protocol), and Kong** — runtime guardrails, compliance, approval workflows, and JML lifecycles.
+- 🔐 **Identity &amp; Access (IAM / ZTA):** Led the migration of **45,000 corporate identities** from IBM ISAM to Azure Entra ID at Itaú Unibanco, with SailPoint IGA, Conditional Access, adaptive MFA, and NHI governance.
+- ☁️ **Cloud Resilience &amp; FinOps:** Engineered multi-region Azure topologies reaching **99.99% availability** (40+ SPOFs removed) and delivered **R$ 17M+ in OpEx savings** via FinOps and platform modernization.
+- 🎓 **Background:** MBA in IT Strategic Management (FIAP) · B.S. in Computer Engineering (Estácio) · Based in Rio de Janeiro, Brazil (BRT / EST).
 
 ---
 
-### 🛠️ Languages and Tools 
+### 🧭 Core Practice Areas &amp; Credentials
+
+| Domain | Focus |
+| :--- | :--- |
+| **AI Security &amp; Agents** | Okta · MCP · Kong · Runtime Guardrails · Secure RAG · LangGraph · CrewAI · JML for NHIs |
+| **Identity &amp; Zero Trust** | Entra ID · Okta · SailPoint IGA · Conditional Access · OAuth 2.0 / SAML · PAM &amp; PIM |
+| **Cloud &amp; Resilience** | Azure · AWS · OCI · Well-Architected · Multi-Region BCDR · Defender for Cloud |
+| **DevOps, SRE &amp; FinOps** | Kubernetes · Docker · CI/CD · Dynatrace · Datadog · Grafana · Python · PowerShell |
+
+**Selected Certifications:** Azure Solutions Architect Expert (AZ-305) · AWS Solutions Architect – Associate (SAA-C03) · ISO/IEC 27001 Lead Auditor · SailPoint Certified Identity Security Leader · CTEM (XM Cyber) · OCI 2025 Certified Architect · ITIL 4 &amp; COBIT 2019 — [View badges on Credly](https://www.credly.com/users/carlos-eduardo-barbosa-da-silva/badges#credly)
+
+---
+
+### 🛠️ Languages and Tools
+
 <p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/aws" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/azure" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=azure" alt="azure" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/grafana" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=grafana" alt="grafana" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/huggingface" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/huggingface" alt="huggingface" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/kubernetes" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/></a>
+  <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=azure" alt="Microsoft Azure" width="40" height="40"/></a>
+  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=aws" alt="Amazon Web Services" width="40" height="40"/></a>
+  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" width="40" height="40"/></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="40" height="40"/></a>
+  <a href="https://www.terraform.io/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=terraform" alt="Terraform" width="40" height="40"/></a>
+  <a href="https://grafana.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=grafana" alt="Grafana" width="40" height="40"/></a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" alt="Python" width="40" height="40"/></a>
+  <a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" width="40" height="40"/></a>
+  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" width="40" height="40"/></a>
 </p>
 
-### 🚀 Vibe Code Projects
+---
 
-*   **[Slider Clock](https://slider-clock.vercel.app/)**
-*   **[Calcula Porcentagem](https://calcula-porcentagem.vercel.app/)**
-*   **[Imperium Romanum](https://imperium-romanum.vercel.app/)**
-*   **[Dota 2 Pick List](https://dota2-pick-list.vercel.app/)**
-*   **[Tabela Copa do Mundo 2026](https://tabela-jogos-copa-do-mundo-2026.vercel.app/)**
+### 🚀 Featured Projects &amp; Recent Builds
+
+#### Architecture, AI &amp; Automation
+- **[plano-diretor-iam](https://github.com/cadubarbosabr/plano-diretor-iam)** — Enterprise IAM Master Plan covering Zero Trust architecture, migration roadmap, risk, compliance, and cost analysis.
+- **[formal-math-estudo](https://github.com/cadubarbosabr/formal-math-estudo)** ([Live Portal](https://cadubarbosabr.github.io/formal-math-estudo/)) — Interactive Lean 4 visual portal studying `anthropics/formal-math`.
+- **[x-vertical-carousel-slicer](https://github.com/cadubarbosabr/x-vertical-carousel-slicer)** — Python CLI that slices any image into 20 vertical segments optimized for X carousel posts.
+- **[multiagents](https://github.com/cadubarbosabr/multiagents)** — Local multi-agent experimentation powered by Phi4-Mini.
+
+#### Live Data Products &amp; Editorial Automation
+- **[novo-nexo-journal](https://github.com/cadubarbosabr/novo-nexo-journal)** ([Live](https://cadubarbosabr.github.io/novo-nexo-journal/)) — Factual, non-partisan digital broadsheet with automated daily editions via GitHub Actions and GitHub Pages.
+- **[roubot](https://github.com/cadubarbosabr/roubot)** ([Live](https://roubot-br.vercel.app)) — Autonomous daily tracker and executive dashboard of tax changes in Brazil (2023–present) backed by a structured JSON dataset.
+- **[analise-planos-governo-26](https://github.com/cadubarbosabr/analise-planos-governo-26)** ([Live](https://analise-planos-governo-26.vercel.app)) — Comparative analytical dashboard covering 2027–2030 government plans across 40 topics.
+
+#### Engineering Tools &amp; Web Experiments
+- **[cadubarbosa.com.br/en/tools](https://www.cadubarbosa.com.br/en/tools/)** — Free utilities for tech leaders: *Downtime Cost Calculator*, *ADR Generator*, *Zero Trust Maturity Assessment*, *STRIDE Threat Model*, and *Tech Lead Prompt Pack*.
+- **Interactive apps:** [Progresso do Ano 3D](https://cadubarbosabr.github.io/progresso-do-ano-3d/) · [Slider Clock](https://slider-clock.vercel.app/) · [Calcula Porcentagem](https://calcula-porcentagem.vercel.app/) · [Calculadora CLT vs PJ](https://calculadora-de-salario-clt-pj.vercel.app) · [Tabela Copa 2026](https://tabela-jogos-copa-do-mundo-2026.vercel.app/) · [Imperium Romanum](https://imperium-romanum.vercel.app/)
 
 ---
 
-### 📊 GitHub Stats & Achievements
+### 📊 GitHub Stats &amp; Achievements
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
     <img src="https://github-profile-trophy.vercel.app/?username=cadubarbosabr&theme=radical&margin-w=15&column=7" alt="Trophies" />
-  </a> 
+  </a>
 </p>
 
 ---
@@ -56,13 +90,19 @@ Over 15 years of experience in Information Technology building, securing, and ar
 ### 📫 Connect With Me
 
 <p align="left">
-  <a href="mailto:sicwnb@outlook.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://www.cadubarbosa.com.br/en/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Website-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
-  <a href="https://linkedin.com/in/cbarbosa9" target="_blank">
+  <a href="https://linkedin.com/in/cbarbosa9" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://medium.com/@cadubarbosa" target="_blank">
+  <a href="https://www.credly.com/users/carlos-eduardo-barbosa-da-silva/badges#credly" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
+  </a>
+  <a href="https://medium.com/@cadubarbosa" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+  </a>
+  <a href="mailto:sicwnb@outlook.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
   </a>
 </p>
