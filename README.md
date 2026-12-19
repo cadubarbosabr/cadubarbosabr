@@ -58,22 +58,25 @@ I operate at the intersection of **AI Security Engineering**, **Zero Trust IAM**
 
 ---
 
-### 🚀 Featured Projects &amp; Recent Builds
+### 🚀 Latest Public Projects *(Auto-Updated)*
 
-#### Architecture, AI &amp; Automation
-- **[plano-diretor-iam](https://github.com/cadubarbosabr/plano-diretor-iam)** — Enterprise IAM Master Plan covering Zero Trust architecture, migration roadmap, risk, compliance, and cost analysis.
-- **[formal-math-estudo](https://github.com/cadubarbosabr/formal-math-estudo)** ([Live Portal](https://cadubarbosabr.github.io/formal-math-estudo/)) — Interactive Lean 4 visual portal studying `anthropics/formal-math`.
-- **[x-vertical-carousel-slicer](https://github.com/cadubarbosabr/x-vertical-carousel-slicer)** — Python CLI that slices any image into 20 vertical segments optimized for X carousel posts.
-- **[multiagents](https://github.com/cadubarbosabr/multiagents)** — Local multi-agent experimentation powered by Phi4-Mini.
+<!-- LATEST-REPOS:START -->
+| Project | What it does | Stack | Live | Updated |
+| :--- | :--- | :--- | :---: | :---: |
+| **[novo-nexo-journal](https://github.com/cadubarbosabr/novo-nexo-journal)** | Novo Nexo: jornal digital factual sem política, layout Atlas Broadsheet em React + Tailwind, com coleta diária via Gi... | `HTML` | [Demo](https://cadubarbosabr.github.io/novo-nexo-journal/) | `2026-12-19` |
+| **[roubot](https://github.com/cadubarbosabr/roubot)** | Autonomous daily tracker and executive dashboard of tax increases in Brazil (2023-present) with structured JSON dataset. | `CSS` | [Demo](https://roubot-br.vercel.app) | `2026-12-19` |
+| **[progresso-do-ano-3d](https://github.com/cadubarbosabr/progresso-do-ano-3d)** | Contador de progresso do ano em 3D (Three.js) com 3 visualizacoes estilo Apple | `HTML` | [Demo](https://cadubarbosabr.github.io/progresso-do-ano-3d/) | `2026-12-19` |
+| **[formal-math-estudo](https://github.com/cadubarbosabr/formal-math-estudo)** | Portal visual interativo Lean 4 e estudo de anthropics/formal-math | `Lean` | [Demo](https://cadubarbosabr.github.io/formal-math-estudo/) | `2026-12-19` |
+| **[x-vertical-carousel-slicer](https://github.com/cadubarbosabr/x-vertical-carousel-slicer)** | Transforms a single image into a ZIP containing exactly 20 vertical slices optimized for X (Twitter) carousel posts | `Python` | — | `2026-12-19` |
+| **[analise-planos-governo-26](https://github.com/cadubarbosabr/analise-planos-governo-26)** | Dashboard analitico e comparativo dos planos de governo 2027-2030 de Lula e Flavio Bolsonaro em 40 temas | `HTML` | [Demo](https://analise-planos-governo-26.vercel.app) | `2026-12-19` |
 
-#### Live Data Products &amp; Editorial Automation
-- **[novo-nexo-journal](https://github.com/cadubarbosabr/novo-nexo-journal)** ([Live](https://cadubarbosabr.github.io/novo-nexo-journal/)) — Factual, non-partisan digital broadsheet with automated daily editions via GitHub Actions and GitHub Pages.
-- **[roubot](https://github.com/cadubarbosabr/roubot)** ([Live](https://roubot-br.vercel.app)) — Autonomous daily tracker and executive dashboard of tax changes in Brazil (2023–present) backed by a structured JSON dataset.
-- **[analise-planos-governo-26](https://github.com/cadubarbosabr/analise-planos-governo-26)** ([Live](https://analise-planos-governo-26.vercel.app)) — Comparative analytical dashboard covering 2027–2030 government plans across 40 topics.
+<sub>Auto-updated daily from GitHub API based on latest push activity (excludes forks, archived repos, and this profile README).</sub>
+<!-- LATEST-REPOS:END -->
 
-#### Engineering Tools &amp; Web Experiments
-- **[cadubarbosa.com.br/en/tools](https://www.cadubarbosa.com.br/en/tools/)** — Free utilities for tech leaders: *Downtime Cost Calculator*, *ADR Generator*, *Zero Trust Maturity Assessment*, *STRIDE Threat Model*, and *Tech Lead Prompt Pack*.
-- **Interactive apps:** [Progresso do Ano 3D](https://cadubarbosabr.github.io/progresso-do-ano-3d/) · [Slider Clock](https://slider-clock.vercel.app/) · [Calcula Porcentagem](https://calcula-porcentagem.vercel.app/) · [Calculadora CLT vs PJ](https://calculadora-de-salario-clt-pj.vercel.app) · [Tabela Copa 2026](https://tabela-jogos-copa-do-mundo-2026.vercel.app/) · [Imperium Romanum](https://imperium-romanum.vercel.app/)
+#### More Highlights &amp; Engineering Tools
+- **Architecture &amp; AI:** [plano-diretor-iam](https://github.com/cadubarbosabr/plano-diretor-iam) (Zero Trust IAM Master Plan) · [multiagents](https://github.com/cadubarbosabr/multiagents) (Local multi-agent experiments with Phi4-Mini)
+- **Engineering Tools (Website):** [cadubarbosa.com.br/en/tools](https://www.cadubarbosa.com.br/en/tools/) — *Downtime Cost Calculator*, *ADR Generator*, *Zero Trust Maturity Assessment*, *STRIDE Threat Model*, and *Tech Lead Prompt Pack*.
+- **Interactive Web &amp; Utilities:** [Slider Clock](https://slider-clock.vercel.app/) · [Calcula Porcentagem](https://calcula-porcentagem.vercel.app/) · [Calculadora CLT vs PJ](https://calculadora-de-salario-clt-pj.vercel.app) · [Tabela Copa 2026](https://tabela-jogos-copa-do-mundo-2026.vercel.app/) · [Imperium Romanum](https://imperium-romanum.vercel.app/)
 
 ---
 
