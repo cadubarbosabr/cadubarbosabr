@@ -65,12 +65,12 @@ I operate at the intersection of **AI Security Engineering**, **Zero Trust IAM**
 <!-- LATEST-REPOS:START -->
 | Project | What it does | Stack | Live | Updated |
 | :--- | :--- | :--- | :---: | :---: |
-| **[novo-nexo-journal](https://github.com/cadubarbosabr/novo-nexo-journal)** | Novo Nexo: jornal digital factual sem política, layout Atlas Broadsheet em React + Tailwind, com coleta diária via GitHub Actions e publicação no GitHub Pages. | `HTML` | [Demo](https://cadubarbosabr.github.io/novo-nexo-journal/) | `2026-12-20` |
-| **[roubot](https://github.com/cadubarbosabr/roubot)** | Autonomous daily tracker and executive dashboard of tax increases in Brazil (2023-present) with structured JSON dataset. | `CSS` | [Demo](https://roubot-br.vercel.app) | `2026-12-19` |
+| **[novo-nexo-journal](https://github.com/cadubarbosabr/novo-nexo-journal)** | Novo Nexo: jornal digital factual sem política, layout Atlas Broadsheet em React + Tailwind, com coleta diária via GitHub Actions e publicação no GitHub Pages. | `HTML` | [Demo](https://cadubarbosabr.github.io/novo-nexo-journal/) | `2026-12-21` |
+| **[roubot](https://github.com/cadubarbosabr/roubot)** | Autonomous daily tracker and executive dashboard of tax increases in Brazil (2023-present) with structured JSON dataset. | `CSS` | [Demo](https://roubot-br.vercel.app) | `2026-12-21` |
+| **[vibe-coder-skills](https://github.com/cadubarbosabr/vibe-coder-skills)** | As 8 skills essenciais para sair do vibe coding e entregar projetos prontos para producao no Google Antigravity. | `Docs` | — | `2026-12-20` |
 | **[progresso-do-ano-3d](https://github.com/cadubarbosabr/progresso-do-ano-3d)** | Contador de progresso do ano em 3D (Three.js) com 3 visualizacoes estilo Apple | `HTML` | [Demo](https://cadubarbosabr.github.io/progresso-do-ano-3d/) | `2026-12-19` |
 | **[formal-math-estudo](https://github.com/cadubarbosabr/formal-math-estudo)** | Portal visual interativo Lean 4 e estudo de anthropics/formal-math | `Lean` | [Demo](https://cadubarbosabr.github.io/formal-math-estudo/) | `2026-12-19` |
 | **[x-vertical-carousel-slicer](https://github.com/cadubarbosabr/x-vertical-carousel-slicer)** | Transforms a single image into a ZIP containing exactly 20 vertical slices optimized for X (Twitter) carousel posts | `Python` | — | `2026-12-19` |
-| **[analise-planos-governo-26](https://github.com/cadubarbosabr/analise-planos-governo-26)** | Dashboard analitico e comparativo dos planos de governo 2027-2030 de Lula e Flavio Bolsonaro em 40 temas | `HTML` | [Demo](https://analise-planos-governo-26.vercel.app) | `2026-12-19` |
 
 <sub>Auto-updated daily from GitHub API based on latest push activity (excludes forks, archived repos, and this profile README).</sub>
 <!-- LATEST-REPOS:END -->
